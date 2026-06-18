@@ -1,0 +1,8 @@
+{
+  "name": "feature-pipeline",
+  "description": "A five-stage feature pipeline (Planner → Designer → Coder → Tester → Reviewer) that turns a feature request into reviewed, tested code. Run with /ship.",
+  "version": "0.1.0",
+  "author": {
+    "name": "erangel"
+  }
+}
